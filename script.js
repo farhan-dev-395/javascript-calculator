@@ -1,4 +1,4 @@
-let history = []; // array to store history
+let history = []; 
 
 function calculate(operator) {
 
